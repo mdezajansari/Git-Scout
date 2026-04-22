@@ -1,6 +1,6 @@
 # 🕵️‍♂️ Git Scout
 
-DevDetective is a sleek and responsive **GitHub profile search application** built using HTML, CSS, and JavaScript.
+Git Scout is a sleek and responsive **GitHub profile search application** built using HTML, CSS, and JavaScript.
 It allows users to search for any GitHub username and view detailed profile information instantly.
 
 ---
